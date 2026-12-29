@@ -152,7 +152,10 @@ class _PantallaMapaState extends State<PantallaMapa> {
                 if (widget.centro != null) _marca(widget.centro!, 'Aquí', Tono.radio, null),
               ],
             ),
-            Scalebar(textStyle: letra(13, color: Tono.claro), lineColor: Tono.claro),
+            Scalebar(
+              textStyle: letra(13, color: Tono.claro),
+              lineColor: Tono.claro,
+            ),
           ],
         ),
         Positioned(
