@@ -1,0 +1,9 @@
+/.gradle
+/captures/
+/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
+# Nunca subas tu clave de firma.
+key.properties
+**/*.keystore
+**/*.jks

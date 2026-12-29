@@ -1,0 +1,26 @@
+# Flutter y Dart
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+/build/
+/coverage/
+*.log
+*.iml
+.idea/
+
+# Android
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Se entregan aparte
+*.apk
+*.aab
+*.pdf
+/guia/
+
+# Biblioteca de pruebas para Windows (la baja herramientas/preparar-windows.ps1)
+/herramientas/libsodium.dll
+
+# Resultados de la prueba en el emulador
+/capturas/
