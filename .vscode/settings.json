@@ -1,0 +1,4 @@
+{
+  "editor.formatOnSave": true,
+  "files.exclude": { "**/.dart_tool": true, "build": true, "android/.gradle": true }
+}

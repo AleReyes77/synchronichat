@@ -1,0 +1,19 @@
+version: 2
+updates:
+  - package-ecosystem: pub
+    directory: /
+    schedule: { interval: monthly }
+    groups: { dart: { patterns: ["*"] } }
+  - package-ecosystem: gradle
+    directory: /android
+    schedule: { interval: monthly }
+    groups: { android: { patterns: ["*"] } }
+    # Estas tres deben ser las que admite cada versión de Flutter: se suben a mano junto con él.
+    ignore:
+      - dependency-name: com.android.application
+      - dependency-name: org.jetbrains.kotlin.android
+      - dependency-name: gradle-wrapper
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
+    groups: { acciones: { patterns: ["*"] } }

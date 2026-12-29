@@ -1,0 +1,45 @@
+name: synchronichat
+description: "Mensajería cifrada que sigue funcionando sin Internet ni torres de telefonía."
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=3.50.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0 # Botones, listas y demás piezas de Material Design.
+  ffi: ^2.2.0 # Llamar a libsodium, escrita en C.
+  sqlite3: ^3.9.4 # Base de datos local.
+  mobile_scanner: ^7.5.1 # Leer códigos QR con la cámara.
+  qr: ^4.0.1 # Dibujar códigos QR.
+  flutter_map: ^8.4.0 # Mapa que funciona con datos locales.
+  latlong2: ^0.10.1 # Coordenadas y distancias.
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+# Pide la versión de SQLite que sabe cifrar todo el archivo.
+hooks:
+  user_defines:
+    sqlite3:
+      source: sqlite3mc
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/mapa/paises.json
+    - assets/fuentes/OFL.txt
+  fonts:
+    - family: Atkinson
+      fonts:
+        - asset: assets/fuentes/AtkinsonHyperlegibleNext.ttf
+    - family: AtkinsonMono
+      fonts:
+        - asset: assets/fuentes/AtkinsonHyperlegibleMono.ttf

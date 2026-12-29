@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Abrir en el teléfono",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "Nodo de prueba en esta computadora",
+      "type": "dart",
+      "request": "launch",
+      "program": "herramientas/nodo_pc.dart",
+      "args": ["--eco", "--puerto=47474"],
+      "console": "terminal"
+    },
+    {
+      "name": "Todas las pruebas",
+      "type": "dart",
+      "request": "launch",
+      "program": "test/"
+    }
+  ]
+}
